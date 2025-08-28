@@ -1,5 +1,7 @@
 # ECE2112_PA1
 
+Created by: Kyle Zenrick C. Ladanan, 2ECE-C
+
 **Contents**
 1. Alphabet Soup Problem
    - Create a function that takes a string and returns a string with its letters in alphabetical order.
